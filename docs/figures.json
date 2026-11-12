@@ -24,5 +24,5 @@
   "ontology_row_count": 30,
   "tool_method_count": 13,
   "ontology_outside_count": 1,
-  "ontology_alt": "BranchLoom ranks 9 of 24 in phylo (Combined 76.0, SOTA baseline 82.4). It uses 13 ontology methods; 1 are outside the reference library (1 published in field)."
+  "ontology_alt": "BranchLoom ranks 9 of 24 in phylo (Combined 76.0, SOTA baseline 82.4). It uses 13 ontology methods; 1 is outside the reference library (1 published in field)."
 }
