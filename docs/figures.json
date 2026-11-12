@@ -1,0 +1,28 @@
+{
+  "flow_has_accent_key": true,
+  "flow_stage_count": 14,
+  "flow_stage_titles": [
+    "Encode the alignment",
+    "Set DNA rates",
+    "Set protein rates",
+    "Set gamma rates",
+    "Fit pair distances",
+    "Join nearest clusters",
+    "Score weighted site patterns",
+    "Fit branch lengths",
+    "Assign site rate categories",
+    "Score local rearrangements",
+    "Improve adjacent splits",
+    "Prune and regraft subtrees",
+    "Perturb and reoptimise",
+    "Validate and write the tree"
+  ],
+  "tool": "BranchLoom",
+  "category": "phylo",
+  "ontology_task": "phylo",
+  "feed_date": "2026-11-11",
+  "ontology_row_count": 30,
+  "tool_method_count": 13,
+  "ontology_outside_count": 1,
+  "ontology_alt": "BranchLoom ranks 9 of 24 in phylo (Combined 76.0, SOTA baseline 82.4). It uses 13 ontology methods; 1 are outside the reference library (1 published in field)."
+}
