@@ -77,7 +77,7 @@
     {
       "id": "dna",
       "title": "Set DNA rates",
-      "detail": "Use reversible rates and count +0.5 frequencies; refit both during search.",
+      "detail": "Use reversible rates; add +0.5 to counts for base frequencies; refit both during search.",
       "methods": [
         "substitution_model/nucleotide_model/general_time_reversible",
         "substitution_model/state_frequencies/state_frequency_estimation"
@@ -433,7 +433,7 @@
     {
       "id": "assign",
       "title": "Assign site rate categories",
-      "detail": "Use ≥99.5 % posterior confidence; require ≥200 taxa, memory fit and, for early switching, ≥2 % per rate.",
+      "detail": "Use ≥99.5 % mean posterior confidence; ≥200 taxa, enough memory; early switch: ≥2 % of sites per rate.",
       "methods": [
         "rate_heterogeneity/site_specific_rates/per_site_rate_categories"
       ],
@@ -706,7 +706,7 @@
     {
       "id": "finish",
       "title": "Validate and write the tree",
-      "detail": "Check assigned searches; refine full sites if needed and time allows; expand duplicate tips and write Newick.",
+      "detail": "Check assigned-rate searches; refine all sites if needed and time allows; expand duplicate tips; write Newick.",
       "methods": [],
       "condition": null,
       "drops": null,

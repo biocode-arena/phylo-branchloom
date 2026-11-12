@@ -22,14 +22,12 @@ Rank 9 of 24 in the phylo Software Ranking, feed of 2026-11-11.
 
 *Figure 1. How BranchLoom works. Steps of the default run in the benchmark, summarised by an LLM from the benchmarked source, each anchored to code lines. Tags name the ontology slot. ◆ step uses a method outside the reference library (figure 2).*
 
-The program reads an aligned FASTA, collapses identical sequences, and treats the data as protein when it finds amino-acid letters.
-DNA uses GTR with fitted exchangeabilities and frequencies, and protein uses the published LG exchangeabilities and frequencies.
-Four discrete gamma categories model rate variation, and the shape is fitted by golden-section search.
-Pairwise distances maximize the likelihood over a grid on up to 4,000 DNA or 8,000 protein sites, and BIONJ with distance variances builds the start tree.
-Likelihoods use Felsenstein pruning with cached directional messages, and branch lengths use safeguarded Newton steps.
-The search alternates NNI, five-branch NNI, SPR with radius 3 to 5 plus distant targets from ancestral-state profiles, and weak-edge perturbation.
-For large inputs it assigns each site its most probable gamma category, then checks the tree against the full mixture likelihood.
-The search stops at a wall-clock budget.
+- Collapse identical aligned FASTA sequences, classifying data as protein when amino-acid letters occur
+- Fit GTR exchangeabilities and frequencies for DNA or use published LG parameters for protein, with four gamma categories
+- Build BIONJ from likelihood-maximized distances on up to 4,000 DNA or 8,000 protein sites
+- Optimize branches with safeguarded Newton steps on cached directional pruning messages
+- Alternate NNI, five-branch NNI, SPR at radius 3 to 5 with distant ancestral-profile targets, and weak-edge perturbation
+- Assign sites their most probable gamma category for large inputs, then check the full mixture likelihood
 
 ## Design compared with established tools
 
